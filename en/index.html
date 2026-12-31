@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eye · Search your coding agent sessions</title>
+  <meta name="description" content="Search local Claude Code, Codex and other coding sessions. Jump straight to the turn, read the answer and inspect its code changes.">
+  <link rel="canonical" href="https://dylankyc.github.io/eye/en/">
+  <link rel="alternate" hreflang="zh-CN" href="https://dylankyc.github.io/eye/">
+  <link rel="alternate" hreflang="en" href="https://dylankyc.github.io/eye/en/">
+  <link rel="alternate" hreflang="x-default" href="https://dylankyc.github.io/eye/">
+  <meta property="og:title" content="Eye · Search your coding agent sessions">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dylankyc.github.io/eye/en/">
+  <meta property="og:description" content="Search local Claude Code, Codex and other coding sessions. Jump straight to the turn, read the answer and inspect its code changes.">
+  <meta property="og:image" content="https://dylankyc.github.io/eye/assets/reader.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/eye.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../site.css">
+  <script src="../demo.js" defer></script>
+  <script src="../site.js" defer></script>
+</head>
+<body data-root="../" data-github="https://github.com/dylankyc/eye">
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" class="symbols"><defs><symbol id="i-globe" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M2 12h20M12 2q-8 10 0 20 8-10 0-20"/></symbol><symbol id="i-external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v18m-8-8 8 8 8-8"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0ZM16 16l5.5 5.5"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5 19 19M5 19 19 5"/></symbol><symbol id="i-chat" viewBox="0 0 24 24"><path d="M5 3h14q2 0 2 2v11q0 2-2 2H9l-6 4V5q0-2 2-2ZM7.5 8h9M7.5 12h6"/></symbol><symbol id="i-turns" viewBox="0 0 24 24"><path d="M4 4v8q0 4 4 4h12m-5-5 5 5-5 5"/></symbol><symbol id="i-left" viewBox="0 0 24 24"><path d="m14.5 5-7 7 7 7"/></symbol><symbol id="i-right" viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7"/></symbol><symbol id="i-zoom" viewBox="0 0 24 24"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0ZM16 16l5.5 5.5M7 10.5h7M10.5 7v7"/></symbol><symbol id="i-copy" viewBox="0 0 24 24"><path d="M9 9h12v12H9zM5 15H3V3h12v2"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5 11-11"/></symbol><symbol id="i-stack" viewBox="0 0 24 24"><path d="M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><path d="M5 10h14v11H5zM8 10V7a4 4 0 1 1 8 0v3M12 15v2"/></symbol><symbol id="i-files" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5ZM14 2v6h5M8.5 12H15m-6.5 4H13"/></symbol><symbol id="i-diff" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14.5 4l-5 16"/></symbol><symbol id="i-trace" viewBox="0 0 24 24"><path d="M3 4h8v3H3zM7 11h8v3H7zM13 18h8v3h-8z"/></symbol><symbol id="i-metrics" viewBox="0 0 24 24"><path d="M4 3v18h17M8 16v-5m5 5V4m5 12V8"/></symbol><symbol id="i-user" viewBox="0 0 24 24"><path d="M16.5 7.5a4.5 4.5 0 1 1-9 0 4.5 4.5 0 1 1 9 0M4 21a8 7 0 0 1 16 0"/></symbol><symbol id="i-assistant" viewBox="0 0 24 24"><path d="M10 4q0 9 9 9-9 0-9 9 0-9-9-9 9 0 9-9ZM19 1v7m-3.5-3.5h7"/></symbol><symbol id="i-claude" viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M5 5l14 14M5 19 19 5M8 3l8 18M3 16l18-8M3 8l18 8M8 21l8-18"/></symbol><symbol id="i-codex" viewBox="0 0 24 24"><path d="M3 7q0-3 3-3h12q3 0 3 3v10q0 3-3 3H6q-3 0-3-3ZM7 9l3 3-3 3m6 0h4"/></symbol><symbol id="i-pi" viewBox="0 0 24 24"><path d="M3 8q2-3 5-2h13M9 6 7 19M16 6v11q0 4 5 1"/></symbol><symbol id="i-opencode" viewBox="0 0 24 24"><path d="M4 4h16v16H4zM9 9h6v6H9z"/></symbol><symbol id="i-antigravity" viewBox="0 0 24 24"><path d="M3 18Q9 18 12 4Q15 18 21 18L12 14Z"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol><symbol id="i-enter" viewBox="0 0 24 24"><path d="M20 5v10H4m5-5-5 5 5 5"/></symbol><symbol id="i-terminal" viewBox="0 0 24 24"><path d="M3 5h18v14H3Zm4 4 3 3-3 3m6 0h4"/></symbol><symbol id="i-monitor" viewBox="0 0 24 24"><path d="M3 4h18v13H3zM9 21h6m-3-4v4"/></symbol><symbol id="i-github" viewBox="0 0 24 24"><path d="M8.5 20.8v-3.6c-3.3.9-4-1.4-4-1.4M15.5 20.8v-3.5c0-1.4-.5-2.2-1.1-2.6 3.2-.4 5.4-1.6 5.4-5.5 0-1-.3-1.9-1.1-2.7.1-.5.4-1.9-.1-3.3-1.1-.2-2.5.6-3.7 1.3a13 13 0 0 0-5.8 0C8 3.8 6.6 3 5.4 3.2c-.5 1.4-.2 2.8-.1 3.3-.8.8-1.1 1.7-1.1 2.7 0 3.9 2.2 5.1 5.4 5.5-.6.4-1.1 1.2-1.1 2.6"/></symbol></defs></svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><a class="brand" href="#top" aria-label="Eye"><img width="41" height="34" src="../assets/eye.svg" alt="">eye</a>
+    <nav aria-label="Main navigation">
+      <a href="#try" class="enhanced">Try it</a>
+      <a href="#tour">Tour</a>
+      <a href="#download">Download</a>
+    </nav>
+    <div class="links"><a class="language" lang="zh-CN" hreflang="zh-CN" href="../"><svg class="icon i-globe" aria-hidden="true"><use href="#i-globe"/></svg>中文</a><a class="github" href="https://github.com/dylankyc/eye" aria-label="GitHub"><svg class="icon i-github" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span><svg class="icon i-external" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="headline">
+      <div class="copywriting">
+        <h1 id="headline">Why did we<br><em>change that line?</em></h1>
+        <p>Search local chats from Claude Code, Codex and more. Find the exact turn that explains a code change.</p>
+        <div class="actions">
+          <a class="button primary" href="#download"><svg class="icon i-download" aria-hidden="true"><use href="#i-download"/></svg>Get Eye</a>
+          <a class="button enhanced" href="#try">Try search<svg class="icon i-down" aria-hidden="true"><use href="#i-down"/></svg></a>
+        </div>
+        <div class="platforms">Free to use<i></i>macOS <b>·</b> Windows <b>·</b> Linux</div>
+      </div>
+      <img class="hero-image" width="1536" height="1024" src="../assets/reader.webp" alt="" fetchpriority="high">
+    </section>
+    <section id="try" class="demo enhanced" aria-label="Search example sessions">
+    <div class="query"><svg class="icon i-search" aria-hidden="true"><use href="#i-search"/></svg>
+      <input id="query" type="search" value="retry" autocomplete="off" spellcheck="false"
+        placeholder="Search conversations, projects or files…"
+        aria-label="Search example sessions" aria-controls="results" maxlength="100">
+      <button id="clear" aria-label="Clear search"><svg class="icon i-close" aria-hidden="true"><use href="#i-close"/></svg></button>
+      <span class="sample"><svg class="icon i-stack" aria-hidden="true"><use href="#i-stack"/></svg>Sample data</span>
+    </div>
+    <div class="suggestions">
+      <span>Try</span>
+      <button data-term="retry">retry</button><button data-term="client.ts">client.ts</button><button data-term="timeout">timeout</button><button data-term="Codex">Codex</button>
+      <span class="total" role="status" aria-live="polite"></span>
+    </div>
+    <div class="workspace">
+      <div class="finder">
+        <div class="modes" role="group" aria-label="Group results">
+          <button data-mode="sessions"><svg class="icon i-chat" aria-hidden="true"><use href="#i-chat"/></svg>Sessions <span></span></button>
+          <button data-mode="turns"><svg class="icon i-turns" aria-hidden="true"><use href="#i-turns"/></svg>Turns <span></span></button>
+        </div>
+        <div id="results" role="group" aria-label="Search results"></div>
+      </div>
+      <div class="reader">
+        <div class="reader-head">
+          <button id="back" aria-label="Back to results"><svg class="icon i-left" aria-hidden="true"><use href="#i-left"/></svg></button>
+          <span id="position"></span>
+          <div class="stepper">
+            <button id="prev" aria-label="Previous turn"><svg class="icon i-left" aria-hidden="true"><use href="#i-left"/></svg></button>
+            <button id="next" aria-label="Next turn"><svg class="icon i-right" aria-hidden="true"><use href="#i-right"/></svg></button>
+          </div>
+        </div>
+        <div id="detail" tabindex="-1" aria-live="polite" aria-atomic="true"></div>
+      </div>
+      <div class="empty" hidden><strong>No sample matches</strong>
+        <p>Try another word or browse the full sample library.</p>
+        <button id="reset">Show all examples</button></div>
+    </div>
+    <div class="demo-note"><span><svg class="icon i-lock" aria-hidden="true"><use href="#i-lock"/></svg>This demo only searches sample data.</span>
+      <span><kbd>↑</kbd><kbd>↓</kbd> Select <kbd>↵</kbd> Open <kbd>/</kbd> Search</span></div>
+    <script type="application/json" id="examples">[{"agent":"Claude Code","icon":"claude","project":"paper-plane","title":"Fix duplicate charges at checkout","turns":[["Why are some orders charged twice?","Our gateway resends every request after a 503. If the payment already went through, sending it again creates a second charge."],["Only retry GET requests. Never resend a payment automatically.","A GET that returns 503 gets up to two retries, after 250 ms and 500 ms. Payment requests are sent only once.","src/api/client.ts","const attempts = 3","const safe = request.method === 'GET'\nconst attempts = safe ? 3 : 1"],["Add a regression test for payments.","The test simulates a 503 and checks for exactly one POST. It passes.","tests/checkout.test.ts","","expect(post).toHaveBeenCalledTimes(1)"],["What happens after a payment timeout?","We show a generic error. We could check the order first, then tell the customer what to do next."],["Add the order status and a link to the receipt.","Paid orders link to a receipt. Pending orders ask the customer to wait before trying again.","src/PaymentStatus.tsx","\u003cErrorMessage />","\u003cOrderStatus id={order.id} />"],["Document the retry policy.","Added the GET delays and the steps to take after a payment timeout.","docs/api.md","","Never resend a payment automatically."],["Run the payment suite once more.","All 12 tests pass, covering duplicate charges, network timeouts and order recovery."]]},{"agent":"Codex","icon":"codex","project":"field-notes","title":"Keep drafts safe offline","turns":[["Save notes locally while offline.","The editor saves drafts locally so edits survive closing the tab.","src/drafts.ts","await sync(note)","await drafts.put(note)\nawait sync(note)"],["Keep the queue after a sync timeout.","Notes stay in the queue until the server acknowledges them.","src/queue.ts","queue.delete(id)","if (ack) queue.delete(id)"],["Retry sync when the connection returns.","The online event now triggers a sync. Only unsent drafts are queued, once each.","src/sync.ts","syncAll()","window.addEventListener('online', syncPending)"]]},{"agent":"OpenCode","icon":"opencode","project":"palette","title":"Improve the photo gallery","turns":[["Add a retry button for failed images.","The button reloads just the failed image and keeps the current scroll position.","ui/Photo.tsx","\u003cError />","\u003cReload onClick={loadPhoto} />"],["Reserve space for each thumbnail.","Each thumbnail has a fixed aspect ratio so the page stays still as images arrive.","ui/photo.css","height: auto;","aspect-ratio: 4 / 3;"]]},{"agent":"Pi","icon":"pi","project":"moonlight","title":"Resolve calendar conflicts","turns":[["Allow back-to-back bookings.","Changed the overlap check. One booking can start exactly when another ends.","src/calendar.ts","return start \u003c= end","return start \u003c end"]]},{"agent":"Antigravity","icon":"antigravity","project":"atlas","title":"Improve documentation search","turns":[["Add a keyboard shortcut for search.","Press slash to focus search and Escape to close. Shortcuts are ignored while typing.","src/shortcuts.ts","","if (key === '/') search.focus()"]]}]</script>
+  </section>
+    <div class="providers">
+      <p>One search across your coding agents</p>
+      <ul><li><svg class="icon i-claude" aria-hidden="true"><use href="#i-claude"/></svg>Claude Code</li><li><svg class="icon i-codex" aria-hidden="true"><use href="#i-codex"/></svg>Codex</li><li><svg class="icon i-opencode" aria-hidden="true"><use href="#i-opencode"/></svg>OpenCode</li><li><svg class="icon i-pi" aria-hidden="true"><use href="#i-pi"/></svg>Pi</li><li><svg class="icon i-antigravity" aria-hidden="true"><use href="#i-antigravity"/></svg>Antigravity</li></ul>
+    </div>
+    <section id="tour" aria-labelledby="tour-title">
+    <h2 id="tour-title">Follow a question into the code</h2>
+    <div class="views enhanced" role="group" aria-label="Product views">
+      <button data-view="transcript" aria-pressed="true"><svg class="icon i-chat" aria-hidden="true"><use href="#i-chat"/></svg>Transcript</button><button data-view="files" aria-pressed="false"><svg class="icon i-files" aria-hidden="true"><use href="#i-files"/></svg>Files</button><button data-view="trace" aria-pressed="false"><svg class="icon i-trace" aria-hidden="true"><use href="#i-trace"/></svg>Trace</button><button data-view="metrics" aria-pressed="false"><svg class="icon i-metrics" aria-hidden="true"><use href="#i-metrics"/></svg>Metrics</button>
+    </div>
+    <figure data-screen="transcript">
+        <figcaption>Jump to a turn in the outline. Read the exchange first, then unfold its tool calls.</figcaption>
+        <a href="../assets/en-transcript.webp" class="shot" aria-label="Enlarge Transcript">
+          <img width="1997" height="1158" loading="lazy" alt="Eye · Transcript — Jump to a turn in the outline. Read the exchange first, then unfold its tool calls." src="../assets/en-transcript.webp">
+          <span><svg class="icon i-zoom" aria-hidden="true"><use href="#i-zoom"/></svg></span>
+        </a>
+      </figure><figure data-screen="files">
+        <figcaption>Compare recorded edits line by line, then jump back to the conversation that explains them.</figcaption>
+        <a href="../assets/en-files.webp" class="shot" aria-label="Enlarge Files">
+          <img width="1997" height="1158" loading="lazy" alt="Eye · Files — Compare recorded edits line by line, then jump back to the conversation that explains them." src="../assets/en-files.webp">
+          <span><svg class="icon i-zoom" aria-hidden="true"><use href="#i-zoom"/></svg></span>
+        </a>
+      </figure><figure data-screen="trace">
+        <figcaption>See when the agent read a file, edited the code and ran the tests, all on one timeline.</figcaption>
+        <a href="../assets/en-trace.webp" class="shot" aria-label="Enlarge Trace">
+          <img width="1997" height="1158" loading="lazy" alt="Eye · Trace — See when the agent read a file, edited the code and ran the tests, all on one timeline." src="../assets/en-trace.webp">
+          <span><svg class="icon i-zoom" aria-hidden="true"><use href="#i-zoom"/></svg></span>
+        </a>
+      </figure><figure data-screen="metrics">
+        <figcaption>See how much context each call used, with a breakdown of input, output and cache reads.</figcaption>
+        <a href="../assets/en-metrics.webp" class="shot" aria-label="Enlarge Metrics">
+          <img width="1997" height="1158" loading="lazy" alt="Eye · Metrics — See how much context each call used, with a breakdown of input, output and cache reads." src="../assets/en-metrics.webp">
+          <span><svg class="icon i-zoom" aria-hidden="true"><use href="#i-zoom"/></svg></span>
+        </a>
+      </figure>
+    <dialog id="zoom" aria-label="Full-size product image">
+      <div class="zoom-head">
+        <button aria-label="Previous screenshot" data-step="-1"><svg class="icon i-left" aria-hidden="true"><use href="#i-left"/></svg></button>
+        <strong></strong>
+        <button aria-label="Next screenshot" data-step="1"><svg class="icon i-right" aria-hidden="true"><use href="#i-right"/></svg></button>
+        <button class="dismiss" aria-label="Close image"><svg class="icon i-close" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="pan"><img alt=""></div>
+    </dialog>
+  </section>
+    <section id="download" class="narrow" aria-labelledby="download-title">
+    <h2 id="download-title">Get Eye on your computer</h2>
+    <p class="intro">Free to use. No account needed. Choose your operating system.</p>
+    <div class="systems enhanced" role="group" aria-label="Operating system"><button type="button" data-target="mac" aria-pressed="false">macOS</button><button type="button" data-target="windows" aria-pressed="false">Windows</button><button type="button" data-target="linux" aria-pressed="false">Linux</button></div>
+    <div class="install"><section data-os="mac" class="platform" aria-label="macOS">
+    <h3 class="system-name">macOS</h3>
+    <div class="preview" hidden>
+      <h3><svg class="icon i-monitor" aria-hidden="true"><use href="#i-monitor"/></svg>Desktop preview <span data-version></span></h3>
+      <p>Requires macOS 12 or later. These test builds are not notarized by Apple.</p>
+      <div class="packages"><a data-package="aarch64.dmg"><svg class="icon i-download" aria-hidden="true"><use href="#i-download"/></svg>Apple Silicon · DMG</a><a data-package="x64.dmg"><svg class="icon i-download" aria-hidden="true"><use href="#i-download"/></svg>Intel · DMG</a></div>
+      <a data-notes>Release notes</a> <span aria-hidden="true">·</span> <a data-sums>SHA256SUMS</a>
+    </div>
+    <h3><svg class="icon i-terminal" aria-hidden="true"><use href="#i-terminal"/></svg>Terminal and browser</h3>
+    <p>On an Apple Silicon Mac, run these Homebrew commands in Terminal.</p>
+    <div class="code"><pre><code>brew tap dylankyc/tap
+brew trust --formula dylankyc/tap/eye
+brew install eye</code></pre>
+    <button class="copy enhanced" type="button" aria-label="Copy command"><svg class="icon i-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg></button></div>
+    <small>If your Homebrew predates brew trust, skip the second line.</small>
+    <p>Start Eye in your browser on this computer.</p>
+    <div class="code"><pre><code>eye serve --host 127.0.0.1</code></pre>
+    <button class="copy enhanced" type="button" aria-label="Copy command"><svg class="icon i-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg></button></div>
+    <div class="archives"><span>CLI archives</span>
+      <a href="https://github.com/dylankyc/eye/releases/latest/download/eye-aarch64-apple-darwin.tar.gz"><svg class="icon i-download" aria-hidden="true"><use href="#i-download"/></svg>Apple Silicon · tar.gz</a>
+    </div>
+  </section><section data-os="windows" class="platform" aria-label="Windows">
+    <h3 class="system-name">Windows</h3>
+    <div class="preview" hidden>
+      <h3><svg class="icon i-monitor" aria-hidden="true"><use href="#i-monitor"/></svg>Desktop preview <span data-version></span></h3>
+      <p>Unsigned test build, unverified on Windows hardware. Setup may download WebView2.</p>
+      <div class="packages"><a data-package="x64-setup.exe"><svg class="icon i-download" aria-hidden="true"><use href="#i-download"/></svg>x64 · EXE</a></div>
+      <a data-notes>Release notes</a> <span aria-hidden="true">·</span> <a data-sums>SHA256SUMS</a>
+    </div>
+    <h3><svg class="icon i-terminal" aria-hidden="true"><use href="#i-terminal"/></svg>Terminal and browser</h3>
+    <p>Run this in PowerShell on Windows x64.</p>
+    <div class="code"><pre><code>irm https://raw.githubusercontent.com/dylankyc/eye/main/install.ps1 | iex</code></pre>
+    <button class="copy enhanced" type="button" aria-label="Copy command"><svg class="icon i-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg></button></div>
+    
+    <p>Start Eye in your browser on this computer.</p>
+    <div class="code"><pre><code>eye serve --host 127.0.0.1</code></pre>
+    <button class="copy enhanced" type="button" aria-label="Copy command"><svg class="icon i-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg></button></div>
+    <div class="archives"><span>CLI archives</span>
+      <a href="https://github.com/dylankyc/eye/releases/latest/download/eye-x86_64-pc-windows-gnu.zip"><svg class="icon i-download" aria-hidden="true"><use href="#i-download"/></svg>x64 · ZIP</a>
+    </div>
+  </section><section data-os="linux" class="platform" aria-label="Linux">
+    <h3 class="system-name">Linux</h3>
+    <div class="preview" hidden>
+      <h3><svg class="icon i-monitor" aria-hidden="true"><use href="#i-monitor"/></svg>Desktop preview <span data-version></span></h3>
+      <p>Choose DEB for Debian or Ubuntu, or try the AppImage on other x64 systems.</p>
+      <div class="packages"><a data-package="amd64.deb"><svg class="icon i-download" aria-hidden="true"><use href="#i-download"/></svg>x64 · DEB</a><a data-package="arm64.deb"><svg class="icon i-download" aria-hidden="true"><use href="#i-download"/></svg>ARM64 · DEB</a><a data-package="amd64.AppImage"><svg class="icon i-download" aria-hidden="true"><use href="#i-download"/></svg>x64 · AppImage</a></div>
+      <a data-notes>Release notes</a> <span aria-hidden="true">·</span> <a data-sums>SHA256SUMS</a>
+    </div>
+    <h3><svg class="icon i-terminal" aria-hidden="true"><use href="#i-terminal"/></svg>Terminal and browser</h3>
+    <p>Run the installer in a terminal on x64 or ARM64 Linux.</p>
+    <div class="code"><pre><code>curl -fsSL https://raw.githubusercontent.com/dylankyc/eye/main/install.sh | sh</code></pre>
+    <button class="copy enhanced" type="button" aria-label="Copy command"><svg class="icon i-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg></button></div>
+    
+    <p>Start Eye in your browser on this computer.</p>
+    <div class="code"><pre><code>eye serve --host 127.0.0.1</code></pre>
+    <button class="copy enhanced" type="button" aria-label="Copy command"><svg class="icon i-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg></button></div>
+    <div class="archives"><span>CLI archives</span>
+      <a href="https://github.com/dylankyc/eye/releases/latest/download/eye-x86_64-unknown-linux-musl.tar.gz"><svg class="icon i-download" aria-hidden="true"><use href="#i-download"/></svg>x64 · tar.gz</a><a href="https://github.com/dylankyc/eye/releases/latest/download/eye-aarch64-unknown-linux-musl.tar.gz"><svg class="icon i-download" aria-hidden="true"><use href="#i-download"/></svg>ARM64 · tar.gz</a>
+    </div>
+  </section></div>
+    <p class="release-links"><a href="https://github.com/dylankyc/eye/releases">All releases <svg class="icon i-external" aria-hidden="true"><use href="#i-external"/></svg></a>
+    <a href="https://github.com/dylankyc/eye/releases/latest/download/SHA256SUMS">CLI checksums <svg class="icon i-download" aria-hidden="true"><use href="#i-download"/></svg></a></p>
+  </section>
+    <section id="faq" class="narrow"><h2>Common questions</h2>
+    <details><summary>Which coding agents does Eye support?<svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Eye reads local sessions from Claude Code, Codex, Pi, OpenCode and Google Antigravity. The details available depend on what each tool records.</p></details><details><summary>Does this site receive my code or chats?<svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>No. The search above runs on fictional sessions in this page. Once installed, Eye reads records on your computer. You can search and browse them offline.</p></details><details><summary>Can I see which files changed?<svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Yes. Open Files, choose a file and review the recorded edit or jump to its turn. If the agent omitted part of an edit, Eye can only show the information it saved.</p></details><details><summary>I already have the CLI. Where do I start?<svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Run <code>eye serve --host 127.0.0.1</code> and search for a phrase or filename in your browser. For a terminal view, run <code>eye</code> inside a project directory.</p></details>
+  </section>
+  </main>
+  <footer><a class="brand" href="#top" aria-label="Eye"><img width="41" height="34" src="../assets/eye.svg" alt="">eye</a><span>© 2026 dylankyc</span>
+    <a href="https://github.com/dylankyc/eye/blob/main/LICENSE">License</a>
+    <a href="https://github.com/dylankyc/eye/issues">Feedback <svg class="icon i-external" aria-hidden="true"><use href="#i-external"/></svg></a><a class="language" lang="zh-CN" hreflang="zh-CN" href="../"><svg class="icon i-globe" aria-hidden="true"><use href="#i-globe"/></svg>中文</a>
+  </footer>
+</body></html>
