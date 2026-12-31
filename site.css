@@ -204,7 +204,7 @@ dialog::backdrop { background: #131412a8; backdrop-filter: blur(3px); }
 .platform .system-name { padding-top: 24px; }
 .site-ready .system-name { display: none; }
 .platform h3 { font-size: 23px; display: flex; gap: 10px; align-items: center; letter-spacing: -.035em; }
-.platform h3 .version { font-size: 13px; color: var(--teal); padding: 4px 8px; border-radius: 6px; background: var(--wash); font-weight: 550; margin-left: auto; letter-spacing: 0; }
+.platform .version { font-size: 13px; color: var(--teal); padding: 4px 8px; border-radius: 6px; background: var(--wash); font-weight: 550; margin-left: auto; letter-spacing: 0; white-space: nowrap; }
 .platform p, .platform small, #faq p { color: #565852; line-height: 1.75; }
 .platform p { margin: 14px 0 10px; font-size: 15.5px; }
 .platform small { display: block; margin: 8px 0 20px; font-size: 13.5px; }
@@ -230,7 +230,7 @@ pre, code { font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mon
 .packages a:hover { background: #393a38; text-decoration: none; }
 .cli summary { display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 550; color: #474944; padding: 20px 0; }
 .cli summary:hover { color: var(--teal); }
-.cli summary .i-right { margin-left: auto; }
+.cli .version:empty { padding: 0; }
 .cli[open] summary .i-right { transform: rotate(90deg); }
 .cli[open] { padding-bottom: 28px; }
 .cli summary + p { margin-top: 0; }
@@ -348,7 +348,7 @@ footer span { margin-right: auto; font-size: 13px; }
   .platform { padding: 0 19px; }
   .platform h3 { font-size: 18px; flex-wrap: wrap; gap: 7px; }
   .platform h3 img { width: 26px; height: auto; }
-  .platform h3 .version { font-size: 12px; padding: 4px 6px; }
+  .platform .version { font-size: 12px; padding: 4px 6px; }
   .preview { padding: 22px 0; }
   .packages a { font-size: 14px; padding-inline: 13px; }
   .desktop-links { font-size: 13px; gap: 9px 16px; }
@@ -380,7 +380,7 @@ footer span { margin-right: auto; font-size: 13px; }
 }
 @media (max-width: 390px) {
   :lang(en) .actions .button { padding-inline: 10px; font-size: 14px; gap: 6px; }
-  .platform h3 .version { font-size: 11px; }
+  .platform .version { font-size: 11px; }
   .platforms { font-size: 11.5px; }
   .suggestions span:first-child, .sample .icon, #position .icon { display: none; }
   .suggestions { justify-content: center; }

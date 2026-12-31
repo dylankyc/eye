@@ -102,6 +102,8 @@
     all("[data-notes]").forEach(a => a.href = github + "/releases/tag/" + tag);
     all("[data-sums]").forEach(a => a.href = assets + "SHA256SUMS");
     all("[data-package]").forEach(a => a.href = assets + "Eye_" + version + "_" + a.dataset.package);
+    const archives = github + "/releases/download/v" + version + "/";
+    all("[data-archive]").forEach(a => a.href = archives + a.dataset.archive);
     if (!desktop) all(".cli").forEach(el => { el.open = false; });
     all(".preview").forEach(el => { el.hidden = false; });
     document.body.dataset.desktop = version;
