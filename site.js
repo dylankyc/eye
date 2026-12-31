@@ -85,21 +85,26 @@
     };
   });
 
-  // A release only changes this same-origin file. Missing or invalid data
-  // leaves the stable CLI install commands and direct downloads usable.
+  // The HTML already contains the verified links. A standalone desktop
+  // release can update the pointer before the next full site deployment.
   async function preview() {
-    const { root, github } = document.body.dataset;
+    const { root, github, desktop } = document.body.dataset;
     const res = await fetch(root + "desktop.json", { cache: "no-cache" });
     if (!res.ok) return;
     const { version } = await res.json();
     if (typeof version !== "string" || !/^\d+\.\d+\.\d+$/.test(version)) return;
+    if (desktop && version.localeCompare(desktop, "en", { numeric: true }) <= 0) return;
     const tag = "desktop-v" + version;
     const assets = github + "/releases/download/" + tag + "/";
+    $(".actions .primary span").textContent = zh ? "下载桌面版" : "Get Eye Desktop";
+    $("[data-hero-version]").textContent = "v" + version + (zh ? " 预览版" : " Preview");
     all("[data-version]").forEach(el => el.textContent = "v" + version);
     all("[data-notes]").forEach(a => a.href = github + "/releases/tag/" + tag);
     all("[data-sums]").forEach(a => a.href = assets + "SHA256SUMS");
     all("[data-package]").forEach(a => a.href = assets + "Eye_" + version + "_" + a.dataset.package);
+    if (!desktop) all(".cli").forEach(el => { el.open = false; });
     all(".preview").forEach(el => { el.hidden = false; });
+    document.body.dataset.desktop = version;
   }
   document.body.classList.add("site-ready");
   preview().catch(() => {});
